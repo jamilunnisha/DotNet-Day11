@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "CyF0CB8m2qg=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\badim\\Day11DI\\Day11DI.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\badim\\.nuget\\packages\\microsoft.aspnetcore.openapi\\10.0.3\\microsoft.aspnetcore.openapi.10.0.3.nupkg.sha512",
+    "C:\\Users\\badim\\.nuget\\packages\\microsoft.openapi\\2.0.0\\microsoft.openapi.2.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}

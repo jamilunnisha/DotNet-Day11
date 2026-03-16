@@ -1,0 +1,6 @@
+@Day11DI_HostAddress = http://localhost:5037
+
+GET {{Day11DI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
